@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071317">
+  <meta name="description" content="《随海》——一份关于潮汐村“随海”习俗的未编目口述史。民俗恐怖 / 档案解谜 / 多结局互动作品。">
+  <meta property="og:title" content="随海 · 潮汐村数字方志馆 S-07">
+  <meta property="og:description" content="每年两次，我们把最珍爱的东西交给海。海从未归还。">
+  <meta property="og:type" content="website">
+  <title>随海 · 潮汐村数字方志馆 S-07</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ocean-bg" aria-hidden="true">
+    <div class="ocean-glow"></div>
+    <div class="wave wave-a"></div>
+    <div class="wave wave-b"></div>
+    <div class="wave wave-c"></div>
+    <div class="fog fog-a"></div>
+    <div class="fog fog-b"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div id="app" class="app">
+    <header class="site-header">
+      <a class="site-brand" href="#" data-action="home" aria-label="返回档案封面">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44"><path d="M7 27c5-7 10-7 15 0s10 7 15 0M7 34c5-7 10-7 15 0s10 7 15 0M14 18c3-5 7-5 10 0s7 5 10 0"/></svg>
+        </span>
+        <span class="brand-copy">
+          <strong>潮汐村数字方志馆</strong>
+          <small>TIDECREST VILLAGE DIGITAL ARCHIVE</small>
+        </span>
+      </a>
+      <div class="header-meta">
+        <span class="header-status"><i></i> 内部测试版</span>
+        <span class="header-code">S-07 / 未结案</span>
+        <button class="icon-btn sound-btn" data-action="sound" aria-label="切换环境音" title="环境音">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sound-label">声音</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="stage" class="stage" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <span>潮汐村数字方志馆 · 口述史计划</span>
+      <span class="footer-dot">·</span>
+      <span>本作品为虚构创作，人物、村落与文献均不存在</span>
+      <span class="footer-dot">·</span>
+      <button class="text-link" data-action="about">关于本档案</button>
+    </footer>
+  </div>
+
+  <div id="overlay" class="overlay" role="dialog" aria-modal="true" aria-label="馆藏档案" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="档案弹窗" hidden></div>
+
+  <noscript>
+    <div class="noscript">本档案需要 JavaScript 才能阅读。</div>
+  </noscript>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
